@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="skills.css">
+    <title>My Skills</title>
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.82/build/spline-viewer.js"></script>
+        <spline-viewer url="https://prod.spline.design/k6vv6jhLpxrJLirB/scene.splinecode"></spline-viewer>
+        
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <style>
+            .container {
+                position: relative;
+                width: 100%;
+                height: 100vh;
+                overflow: hidden;
+            }
+            
+            .background {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(45deg, #ff0000, #ff7300, #fffb00, #48ff00, #00ffd5, #002bff, #7a00ff, #ff00c8, #ff0000);
+                background-size: 400% 400%;
+                animation: gradientBG 15s ease infinite;
+            }
+            
+            .text {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                color: white;
+                font-size: 3rem;
+                text-align: center;
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+                z-index: 10;
+            }
+            
+            @keyframes gradientBG {
+                0% {
+                    background-position: 0% 50%;
+                }
+                50% {
+                    background-position: 100% 50%;
+                }
+                100% {
+                    background-position: 0% 50%;
+                }
+            }
+        </style>
+    </head>
+    </header>
+</head>
+<body>
+    <div>
+        <h1>My skills</h1 mark=non>
+    </div>
+    
+    <div class="container">
+        <div class="background"></div>
+        <div class="text">مرحباً بك في موقعي</div>
+    </div>
+</body>
+</html>
